@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Hub</title>
+    <style>
+        /* 全体の背景とフォント設定 */
+        body { font-family: 'Helvetica Neue', Arial, sans-serif; background: #f0f2f5; margin: 0; display: flex; justify-content: center; align-items: center; min-height: 100vh; color: #333; }
+        .container { background: white; padding: 2.5rem 1.5rem; border-radius: 24px; box-shadow: 0 15px 35px rgba(0,0,0,0.08); width: 90%; max-width: 420px; text-align: center; }
+        
+        /* プロフィール部分 */
+        .profile-img { width: 90px; height: 90px; border-radius: 50%; background: #eee; margin: 0 auto 1.2rem; border: 3px solid #fff; box-shadow: 0 4px 10px rgba(0,0,0,0.1); }
+        h1 { font-size: 1.4rem; margin: 0; color: #222; }
+        .tagline { font-size: 0.85rem; color: #777; margin: 0.5rem 0 1.5rem; }
+        
+        /* 活動内容の紹介（スッキリしたリスト） */
+        .bio-section { text-align: left; background: #f9f9f9; padding: 1rem; border-radius: 12px; margin-bottom: 1.5rem; font-size: 0.85rem; line-height: 1.6; }
+        .bio-section strong { color: #555; }
+
+        /* SNSボタン */
+        .links { margin-top: 1rem; }
+        .link-btn { display: flex; align-items: center; justify-content: center; color: white; padding: 14px; margin: 12px 0; border-radius: 14px; text-decoration: none; font-weight: 600; transition: all 0.2s ease; }
+        .link-btn:hover { transform: translateY(-2px); opacity: 0.9; }
+        
+        .youtube { background: #FF0000; }
+        .x-twitter { background: #000; }
+        .instagram { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+
+        /* 注意書き */
+        .footer-note { font-size: 0.7rem; margin-top: 2rem; color: #aaa; line-height: 1.4; font-style: italic; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile-img" style="background-image: url('icon.jpg'); background-size: cover;"></div>
+        
+        <h1>けいはん。のチャンネル</h1>
+        <p class="tagline">Gaming | Outdoors | Daily Life</p>
+        
+        <div class="bio-section">
+            <strong>🎮 Gaming:</strong> VRChat / REPO / Ready or Not<br>
+            <strong>🎣 Outdoors:</strong> Fishing / Shellfishing / Driving<br>
+            <strong>🏠 Daily Life:</strong> Vlogs / Travel / Device Tours
+        </div>
+        
+        <div class="links">
+            <a href="https://www.youtube.com/channel/UCZBhIIY-hiaof2wUxS9EyHA" class="link-btn youtube" target="_blank" rel="noopener">YouTube</a>
+            <a href="https://x.com/ch_keikun" class="link-btn x-twitter" target="_blank" rel="noopener">X (Twitter)</a>
+            <a href="https://www.instagram.com/keihan.youtube/?hl=ja" class="link-btn instagram" target="_blank" rel="noopener">Instagram</a>
+        </div>
+
+        <p class="footer-note">
+            *Please respect my privacy and avoid any attempts to identify my personal details.
+        </p>
+    </div>
+</body>
+</html>
